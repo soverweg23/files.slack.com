@@ -25,3 +25,6 @@ docs/                       inventaris, terminologie, implementatie
 **SEO:** per taal eigen `<html lang>`, vertaalde title/description, `hreflang` + `x-default`, vertaalde URL-slugs, JSON-LD met `inLanguage`. Het concept is bewust `noindex`.
 
 Zie `docs/` voor inventaris, terminologie en het implementatieplan.
+
+## Replica (zelfde site + taalschakelaar)
+`replica/` bevat echte Perswijn-pagina's met alleen een NL/EN-schakelaar en Engelse tekst. Zie `docs/PLAN-ENGELSE-VERSIE.md`.
