@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "siteName": "Perswijn",
+    "title": "Perswijn - The wine magazine for enthusiasts and professionals",
+    "description": "Independent Dutch wine magazine: over 34,000 tasting notes, eight issues a year, features and tastings for enthusiasts and professionals."
+  },
+  "a11y": { "skip": "Skip to content", "menu": "Menu", "closeMenu": "Close menu", "mainNav": "Main menu", "langNav": "Language selection", "breadcrumb": "Breadcrumb", "footerNav": "Information" },
+  "demo": {
+    "banner": "Concept demo of a multilingual Perswijn website. This is not the live site; buttons marked ‘demo’ are not connected to anything.",
+    "badge": "demo",
+    "dialogTitle": "Demo feature",
+    "dialogBody": "‘{feature}’ is only a demonstration in this concept. On the real website it would connect to the existing perswijn.nl systems (accounts, subscriptions, payments). Nothing has been sent or saved.",
+    "close": "Close",
+    "contentNote": "Demo content: this is sample text for the concept, not a published Perswijn article.",
+    "imageNote": "Image placeholder (demo). Real photography would come from the Perswijn archive."
+  },
+  "nav": { "articles": "Articles", "tasting": "Tasting notes", "subscriptions": "Subscriptions", "agenda": "Events", "translations": "Translation management" },
+  "btn": { "login": "Log in", "sendWine": "Submit a wine", "readArticle": "Read article", "readOnLive": "Read on perswijn.nl", "allArticles": "All articles", "allNotes": "All tasting notes", "back": "Back to overview", "subscribe": "Subscribe", "newsletter": "Sign up", "viewNote": "View tasting note", "viewSubs": "View subscriptions", "all": "All" },
+  "cat": {
+    "background": "Features & Interviews", "columns": "Columns", "food": "Food & Wine", "news": "News", "tasted": "Tasted & Rated", "travel": "Reports & Travel", "knowledge": "Wine Knowledge"
+  },
+  "lang": { "label": "Language", "switchTo": "Switch to {language}", "currentPage": "This page in {language}" },
+  "status": {
+    "published": "Available", "outdated": "Translation out of date", "missing": "Translation missing", "draft": "Draft", "source": "Source", "planned": "Planned", "notActive": "Not activated",
+    "chipNlOnly": "Dutch only", "chipDemo": "Demo", "chipLive": "Original on perswijn.nl"
+  },
+  "notice": {
+    "missingTitle": "This article is not yet available in English",
+    "missingBody": "There is no editorially approved translation yet. We do not show automatic or partial translations. Below is only the original Dutch introduction.",
+    "missingLink": "Read the full article in Dutch",
+    "outdatedTitle": "Note: this translation may be out of date",
+    "outdatedBody": "The Dutch original was updated after this translation was made (source revision {source}, translated from revision {translated}). The Dutch version is authoritative.",
+    "outdatedLink": "View the current Dutch version",
+    "originalLang": "Original text (Dutch)"
+  },
+  "home": {
+    "kicker": "Independent wine magazine",
+    "title": "The wine magazine for enthusiasts and professionals",
+    "lead": "Over 34,000 tasting notes, eight issues a year, features and tastings. Now also available to read in English.",
+    "stat1n": "almost 40", "stat1": "years as the most influential Dutch-language wine magazine",
+    "stat2n": "8", "stat2": "issues a year",
+    "stat3n": "500+", "stat3": "wines tasted and rated in every issue",
+    "latest": "Latest articles",
+    "tastedTitle": "Tasted & Rated",
+    "tastedLead": "Featured tasting notes from the demo.",
+    "fromLive": "Recently on perswijn.nl",
+    "fromLiveNote": "Headlines and short introductions from the live website, for reference. These articles have not been translated yet.",
+    "agendaTitle": "Events",
+    "agendaNote": "Events as listed on perswijn.nl; the English descriptions are proposals for editorial review.",
+    "ctaTitle": "Become a subscriber",
+    "ctaBody": "For every issue we taste and rate more than 500 wines. Read it all in print and digitally.",
+    "pill": "Multilingual concept"
+  },
+  "articles": {
+    "title": "Articles",
+    "lead": "Features, interviews, columns and reports from the editorial team.",
+    "filter": "Filter by section",
+    "demoHeading": "Full sample articles (NL + EN)",
+    "liveHeading": "Headlines from perswijn.nl (reference)",
+    "byline": "By",
+    "minutes": "min read",
+    "published": "Published",
+    "updated": "Updated",
+    "related": "Keep reading",
+    "share": "Language versions of this article",
+    "readingNoResults": "No articles in this section."
+  },
+  "tasting": {
+    "title": "Tasting notes",
+    "lead": "Tasted and rated independently. The wines below are fictional demo wines.",
+    "demoWine": "Demo wine, not a real review",
+    "filter": "Filter by colour",
+    "red": "Red", "white": "White", "sparkling": "Sparkling", "fortified": "Fortified", "rosé": "Rosé",
+    "score": "Score", "scoreOf": "out of 100", "vintage": "Vintage", "grape": "Grape", "appellation": "Origin", "producer": "Producer", "price": "Price", "priceBand": "Price band", "drinkWindow": "Drinking window", "pairing": "With food", "tastingNote": "Tasting note", "colour": "Colour", "facts": "Wine details",
+    "scoreHint": "The scoring scale and price bands are examples in this concept. The real scale comes from the existing system.",
+    "noResults": "No wines match this filter.",
+    "more": "More tasting notes"
+  },
+  "subs": {
+    "title": "Subscriptions",
+    "lead": "Choose the subscription that suits you. All prices are taken from perswijn.nl.",
+    "priceNote": "Prices and terms as shown on perswijn.nl on 24 December 2026. Check them again before launch; they have not been changed.",
+    "demoNote": "Ordering is not connected in this concept (demo). Checkout stays in the existing perswijn.nl system.",
+    "mostChosen": "Most popular", "popular": "Popular",
+    "benefitsTitle": "What you get"
+  },
+  "translations": {
+    "title": "Translation management",
+    "lead": "Demo of the editorial overview: the status of each language per article and wine. Statuses are derived automatically from the source revision.",
+    "table": "Translation status per item",
+    "item": "Item", "type": "Type", "sourceRev": "Source revision",
+    "typeArticle": "Article", "typeWine": "Tasting note",
+    "glossaryTitle": "Terminology list NL → EN",
+    "glossaryLead": "Fixed translations for consistent British English. Full list: docs/TERMINOLOGIE.md.",
+    "dutch": "Dutch", "english": "English", "note": "Note",
+    "langConfigTitle": "Language registry",
+    "langConfigBody": "French and German are prepared in the architecture but not activated. They do not appear in the language selector.",
+    "hreflangTitle": "Example hreflang output for these pages",
+    "legendTitle": "Statuses",
+    "legend": {
+      "published": "Translation is current and approved.",
+      "outdated": "The original changed after the translation; shows a warning and stays available.",
+      "missing": "No translation; the page shows a clear notice and no invented text.",
+      "planned": "Language is prepared but not active."
+    }
+  },
+  "form": {
+    "newsletterTitle": "Sign up for our newsletter",
+    "newsletterLead": "Receive invitations to wine tastings, wine tips, the latest wine news and our sample requests.",
+    "email": "Email address", "type": "Newsletter type", "consumer": "Wine enthusiast newsletter", "business": "Trade newsletter",
+    "company": "Company", "privacy": "We will treat your data with respect. Visit our website for more information about our privacy practices.",
+    "errEmailRequired": "Please enter your email address.", "errEmailInvalid": "Please enter a valid email address, for example name@example.com.", "errCompany": "Please enter your company for the trade newsletter.",
+    "okDemo": "Thank you! (Demo: nothing has been sent or saved.)"
+  },
+  "footer": {
+    "about": "Perswijn is the leading platform for wine enthusiasts and wine professionals alike, with its own magazine, wine competitions, website, social media, tastings and seminars.",
+    "info": "Information", "terms": "Terms and conditions", "privacyPolicy": "Privacy policy", "disclaimer": "Disclaimer", "contact": "Contact",
+    "copyright": "Copyright Perswijn. All rights reserved.",
+    "liveNote": "Legal pages link to the live website."
+  },
+  "seo": {
+    "articlesTitle": "Articles - Perswijn", "articlesDesc": "Features, interviews, columns and reports on wine from the Perswijn editorial team.",
+    "tastingTitle": "Tasting notes - Perswijn", "tastingDesc": "Independently tasted and rated wines (demo content).",
+    "subsTitle": "Subscriptions - Perswijn", "subsDesc": "Subscribe to Perswijn wine magazine: annual subscription, trial subscription, single issue, gift or digital only.",
+    "translationsTitle": "Translation management (demo) - Perswijn", "translationsDesc": "Demo of the editorial translation overview."
+  },
+  "js": { "demoNeeded": "Demo feature" }
+}

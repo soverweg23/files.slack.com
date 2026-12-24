@@ -1,0 +1,5 @@
+[
+ {"id":"vinibio","date":"2027-03-01","city":"Amsterdam","nl":{"title":"ViniBio","text":"De enige B2B-proeverij voor biologische, biodynamische en natuurlijke wijnen in Nederland."},"en":{"title":"ViniBio","text":"The only trade tasting for organic, biodynamic and natural wines in the Netherlands."}},
+ {"id":"ugcb","date":"2027-03-15","city":"Amsterdam","nl":{"title":"PERSWIJN proeverij Union Grands Crus Bordeaux 2027","text":"Ruim 90 topchâteaux laten wijnen van jaargang 2024 proeven."},"en":{"title":"PERSWIJN tasting: Union des Grands Crus de Bordeaux 2027","text":"More than 90 top châteaux present wines from the 2024 vintage."}},
+ {"id":"riesling","date":"2027-06-14","city":"Utrecht","nl":{"title":"Riesling, Pinot & Co. 2027","text":"De 24ste editie van de grootste Duitse wijnmanifestatie in Nederland."},"en":{"title":"Riesling, Pinot & Co. 2027","text":"The 24th edition of the largest German wine event in the Netherlands."}}
+]

@@ -1,0 +1,20 @@
+{
+ "_comment": "Prijzen en voordelen letterlijk overgenomen van https://perswijn.nl/abonnement/ op 24-12-2026. Niet wijzigen zonder bevestiging van Perswijn.",
+ "plans": [
+  {"id":"jaar","badge":"mostChosen","price":"109,75","cycle":{"nl":"per jaar","en":"per year"},
+   "nl":{"name":"Jaarabonnement","sub":"8 nummers per jaar","cta":"Start mijn jaarabonnement","features":["8x per jaar PERSWIJN als eerste in huis","Gratis overal het digitale magazine lezen","Gratis toegang tot het online archief van oude PERSWIJN nummers","Korting op exclusieve wijnproeverijen","Gratis online toegang tot de volledige proefnotities"]},
+   "en":{"name":"Annual subscription","sub":"8 issues a year","cta":"Start my annual subscription","features":["Receive PERSWIJN first, 8 times a year","Read the digital magazine anywhere, free of charge","Free access to the online archive of past PERSWIJN issues","Discounts on exclusive wine tastings","Free online access to the full tasting notes"]}},
+  {"id":"proef","price":"42,50","cycle":{"nl":"per 3 edities","en":"for 3 issues"},"once":true,
+   "nl":{"name":"Proefabonnement","sub":"Eenmalig","cta":"Start mijn proefabonnement","features":["Het abonnement stopt automatisch na 3 nummers","Gratis overal het digitale magazine lezen","Gratis toegang tot het online archief van oude PERSWIJN nummers","Korting op exclusieve wijnproeverijen","Gratis online toegang tot de volledige proefnotities"]},
+   "en":{"name":"Trial subscription","sub":"One-off","cta":"Start my trial subscription","features":["The subscription ends automatically after 3 issues","Read the digital magazine anywhere, free of charge","Free access to the online archive of past PERSWIJN issues","Discounts on exclusive wine tastings","Free online access to the full tasting notes"]}},
+  {"id":"nummer","price":"12,25","cycle":{"nl":"per editie","en":"per issue"},"once":true,
+   "nl":{"name":"Proefnummer","sub":"Eenmalig","cta":"Bestel & ontdek","features":["Ontdek hét wijnmagazine voor professionals en wijnliefhebbers","500+ wijnen geproefd en beoordeeld per nummer","Lees artikelen van gerenomeerde wijnexperts","Bespaar op de winkelprijs"]},
+   "en":{"name":"Single issue","sub":"One-off","cta":"Order & discover","features":["Discover the wine magazine for professionals and wine lovers","500+ wines tasted and rated per issue","Read articles by renowned wine experts","Save on the shop price"]}},
+  {"id":"cadeau","badge":"popular","price":null,"cycle":null,
+   "nl":{"name":"Cadeau-abonnement","sub":"Proefnummer of abonnement","cta":"Bestel dit cadeau","features":["Trakteer op een abonnement","Het beste cadeau voor de échte wijnconnaisseur","Gratis toegang tot het online archief van oude PERSWIJN nummers"]},
+   "en":{"name":"Gift subscription","sub":"Single issue or subscription","cta":"Order this gift","features":["Treat someone to a subscription","The best gift for the true wine connoisseur","Free access to the online archive of past PERSWIJN issues"]}},
+  {"id":"digital","price":"92,00","cycle":{"nl":"per jaar","en":"per year"},"extra":{"nl":"Afgeschreven in 8 termijnen van € 10,- · ≈ € 11,50 per nummer","en":"Billed in 8 instalments of €10 · ≈ €11.50 per issue"},
+   "nl":{"name":"Digital Only abonnement","sub":"","cta":"Abonneer digitaal","features":["PERSWIJN op uw tablet/mobiel","Digitale archief met oude PERSWIJN nummers","Op elk moment opzeggen","Korting op exclusieve wijnproeverijen","Online toegang tot de volledige proefnotities"]},
+   "en":{"name":"Digital Only subscription","sub":"","cta":"Subscribe digitally","features":["PERSWIJN on your tablet or phone","Digital archive of past PERSWIJN issues","Cancel at any time","Discounts on exclusive wine tastings","Online access to the full tasting notes"]}}
+ ]
+}

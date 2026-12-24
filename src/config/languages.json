@@ -1,0 +1,18 @@
+{
+  "_comment": "Taalregister. Zet 'enabled' op true om FR of DE te activeren; zie docs/IMPLEMENTATIE.md.",
+  "default": "nl",
+  "productionBaseUrl": "https://perswijn.nl",
+  "languages": {
+    "nl": { "enabled": true,  "name": "Nederlands", "short": "NL", "locale": "nl_NL", "prefix": "" },
+    "en": { "enabled": true,  "name": "English",    "short": "EN", "locale": "en_GB", "prefix": "en" },
+    "fr": { "enabled": false, "name": "Français",   "short": "FR", "locale": "fr_FR", "prefix": "fr" },
+    "de": { "enabled": false, "name": "Deutsch",    "short": "DE", "locale": "de_DE", "prefix": "de" }
+  },
+  "routes": {
+    "home":         { "nl": "",                "en": "" },
+    "articles":     { "nl": "artikelen",       "en": "articles" },
+    "tasting":      { "nl": "proefnotities",   "en": "tasting-notes" },
+    "subscriptions":{ "nl": "abonnementen",    "en": "subscriptions" },
+    "translations": { "nl": "vertaalbeheer",   "en": "translation-management" }
+  }
+}

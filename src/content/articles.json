@@ -1,0 +1,109 @@
+[
+  {
+    "id": "chenin-blanc", "category": "knowledge", "date": "2026-12-01", "author": "Redactie (demo)", "minutes": 4, "hue": 48,
+    "nl": {
+      "rev": 1, "slug": "chenin-blanc-veelzijdige-druif-van-de-loire",
+      "title": "Chenin blanc: de veelzijdigste witte druif van de Loire",
+      "dek": "Van kurkdroog tot honingzoet, van stil tot mousserend: weinig druiven laten zoveel gezichten zien als chenin blanc.",
+      "meta": "Chenin blanc in de Loire en Zuid-Afrika: stijlen, smaken en wat u moet weten voordat u een fles opentrekt.",
+      "body": [
+        {"t":"p","x":"Chenin blanc heeft een reputatie die moeilijk in één zin te vangen is. In de Loire maakt de druif wijnen met een lange adem, strak van zuren en met geuren van kweepeer, gele appel en bloemenhoning. Dezelfde druif levert in Savennières een droge, minerale wijn op en in Vouvray een zachte, zoetige moelleux."},
+        {"t":"h2","x":"Een druif, vele stijlen"},
+        {"t":"p","x":"De kracht van chenin blanc is zijn hoge natuurlijke zuurgraad. Die houdt zoetere wijnen in balans en geeft droge wijnen de spanning om tientallen jaren te rijpen. Producenten kiezen dan ook bewust voor een stijl, afhankelijk van het jaar: droog (sec), halfdroog (demi-sec), zoet (moelleux) of mousserend."},
+        {"t":"list","items":["Droog en strak: Savennières, Anjou en veel Zuid-Afrikaanse wijnen.","Halfdroog tot zoet: Vouvray en Montlouis-sur-Loire in de betere jaren.","Mousserend: onder meer Crémant de Loire en Vouvray mousseux."]},
+        {"t":"quote","x":"Chenin blanc laat het jaar zien waarin hij gegroeid is. Dat maakt hem eerlijk, en soms onvoorspelbaar."},
+        {"t":"h2","x":"Ook ver van de Loire"},
+        {"t":"p","x":"In Zuid-Afrika, waar de druif lang ‘steen’ werd genoemd, is chenin blanc de meest aangeplante witte druif. Oude wijngaarden in onder meer Swartland en Stellenbosch leveren geconcentreerde, rijke wijnen met een frisse afdronk."},
+        {"t":"p","x":"Wie chenin blanc wil leren kennen, begint het best met twee flessen naast elkaar: een droge uit de Loire en een uit Zuid-Afrika. Let op de zuren, de lengte van de afdronk en de manier waarop het fruit zich in het glas ontwikkelt."}
+      ]
+    },
+    "translations": { "en": {
+      "sourceRev": 1, "slug": "chenin-blanc-the-loires-most-versatile-white-grape", "translator": "demo translation, awaiting editorial review",
+      "title": "Chenin blanc: the Loire’s most versatile white grape",
+      "dek": "From bone dry to honeyed sweetness, still or sparkling: few grapes show as many faces as chenin blanc.",
+      "meta": "Chenin blanc in the Loire and South Africa: styles, flavours and what to know before you open a bottle.",
+      "body": [
+        {"t":"p","x":"Chenin blanc has a reputation that is hard to sum up in a single sentence. In the Loire the grape produces long-lived wines with tight acidity and aromas of quince, yellow apple and blossom honey. The same grape gives a dry, mineral wine in Savennières and a soft, gently sweet moelleux in Vouvray."},
+        {"t":"h2","x":"One grape, many styles"},
+        {"t":"p","x":"The strength of chenin blanc lies in its high natural acidity. It keeps sweeter wines in balance and gives dry wines the tension to age for decades. Producers therefore choose a style deliberately, depending on the vintage: dry (sec), off-dry (demi-sec), sweet (moelleux) or sparkling."},
+        {"t":"list","items":["Dry and taut: Savennières, Anjou and many South African wines.","Off-dry to sweet: Vouvray and Montlouis-sur-Loire in the better vintages.","Sparkling: including Crémant de Loire and Vouvray mousseux."]},
+        {"t":"quote","x":"Chenin blanc shows the year it grew in. That makes it honest, and sometimes unpredictable."},
+        {"t":"h2","x":"Far beyond the Loire"},
+        {"t":"p","x":"In South Africa, where the grape was long known as ‘steen’, chenin blanc is the most widely planted white variety. Old vineyards in areas such as Swartland and Stellenbosch yield concentrated, rich wines with a fresh finish."},
+        {"t":"p","x":"The best way to get to know chenin blanc is to open two bottles side by side: a dry one from the Loire and one from South Africa. Pay attention to the acidity, the length of the finish and the way the fruit develops in the glass."}
+      ]
+    } }
+  },
+  {
+    "id": "rioja-lezen", "category": "knowledge", "date": "2026-12-08", "author": "Redactie (demo)", "minutes": 4, "hue": 340,
+    "nl": {
+      "rev": 1, "slug": "rioja-lezen-van-joven-tot-gran-reserva",
+      "title": "Rioja lezen: van joven tot gran reserva",
+      "dek": "De aanduidingen crianza, reserva en gran reserva zeggen iets over rijping, niet over kwaliteit. Zo leest u het etiket.",
+      "meta": "Uitleg over de rijpingsaanduidingen van Rioja en wat ze betekenen voor de stijl in het glas.",
+      "body": [
+        {"t":"p","x":"Rioja is een van de bekendste wijnstreken van Spanje, en het etiket vertelt meer dan veel wijndrinkers denken. De aanduidingen joven, crianza, reserva en gran reserva geven aan hoe lang de wijn in eik en op fles heeft gerijpt voordat hij de kelder verliet."},
+        {"t":"h2","x":"De rijpingsniveaus"},
+        {"t":"list","items":["Joven: jong en fruitig, vaak zonder of met korte houtrijping.","Crianza: minimaal twee jaar rijping, waarvan minstens een jaar op eik (rode wijn).","Reserva: minimaal drie jaar rijping, waarvan minstens een jaar op eik (rode wijn).","Gran reserva: minimaal vijf jaar rijping, waarvan minstens twee jaar op eik en twee jaar op fles (rode wijn)."]},
+        {"t":"p","x":"Let op: dit zijn minimumeisen volgens de regels van de herkomstbenaming. De exacte voorwaarden kunnen veranderen en verschillen per kleur. Controleer ze altijd bij de bron."},
+        {"t":"h2","x":"Meer dan alleen tempranillo"},
+        {"t":"p","x":"Tempranillo is de hoofddruif, vaak aangevuld met garnacha, graciano en mazuelo. De streek wordt traditioneel verdeeld in Rioja Alta, Rioja Alavesa en Rioja Oriental, elk met een eigen klimaat en een eigen karakter."},
+        {"t":"p","x":"Een lange rijping maakt een wijn niet vanzelf beter. Een crianza van een goede wijngaard kan meer plezier geven dan een gran reserva die vooral naar hout smaakt. Proef dus niet op de aanduiding, maar op het glas."}
+      ]
+    },
+    "translations": { "en": {
+      "sourceRev": 1, "slug": "reading-rioja-from-joven-to-gran-reserva", "translator": "demo translation, awaiting editorial review",
+      "title": "Reading Rioja: from joven to gran reserva",
+      "dek": "The terms crianza, reserva and gran reserva describe ageing, not quality. Here is how to read the label.",
+      "meta": "A guide to Rioja’s ageing categories and what they mean for the style in your glass.",
+      "body": [
+        {"t":"p","x":"Rioja is one of Spain’s best-known wine regions, and its labels say more than many wine drinkers realise. The terms joven, crianza, reserva and gran reserva show how long the wine was aged in oak and in bottle before it left the cellar."},
+        {"t":"h2","x":"The ageing categories"},
+        {"t":"list","items":["Joven: young and fruity, often with little or no oak ageing.","Crianza: at least two years of ageing, of which at least one year in oak (red wine).","Reserva: at least three years of ageing, of which at least one year in oak (red wine).","Gran reserva: at least five years of ageing, of which at least two years in oak and two years in bottle (red wine)."]},
+        {"t":"p","x":"Please note: these are minimum requirements under the appellation rules. The exact conditions can change and differ by colour. Always check them at the source."},
+        {"t":"h2","x":"More than just tempranillo"},
+        {"t":"p","x":"Tempranillo is the main grape, often complemented by garnacha, graciano and mazuelo. The region is traditionally divided into Rioja Alta, Rioja Alavesa and Rioja Oriental, each with its own climate and character."},
+        {"t":"p","x":"Long ageing does not automatically make a wine better. A crianza from a good vineyard can give more pleasure than a gran reserva that mainly tastes of oak. So do not taste the label; taste what is in the glass."}
+      ]
+    } }
+  },
+  {
+    "id": "wijn-bij-kaas", "category": "food", "date": "2026-11-20", "updated": "2026-12-15", "author": "Redactie (demo)", "minutes": 3, "hue": 28,
+    "nl": {
+      "rev": 2, "slug": "wijn-bij-kaas-vijf-vuistregels",
+      "title": "Wijn bij kaas: vijf vuistregels",
+      "dek": "Met een paar simpele principes vindt u bij vrijwel elke kaas een goede wijn, en ontdekt u dat rood niet altijd de beste keuze is.",
+      "meta": "Vijf praktische vuistregels voor wijn en kaas, van intensiteit tot streekgebonden combinaties.",
+      "body": [
+        {"t":"p","x":"Kaas en wijn zijn een klassiek paar, maar niet elke combinatie werkt. Deze vijf vuistregels helpen u op weg."},
+        {"t":"list","items":["Match de intensiteit: een milde kaas vraagt een lichte wijn, een stevige kaas een wijn met meer body.","Zuur snijdt door vet: een frisse witte wijn is vaak een betere partner voor romige kazen dan een zware rode.","Zoet bij zout: blauwe kaas en een zoete wijn zijn een beproefde combinatie.","Pas op met tannine: stevige tannines botsen vaak met kazen met een gewassen korst.","Kies uit dezelfde streek: wat samen groeit, gaat vaak ook samen."]},
+        {"t":"p","x":"Nieuw in deze versie: een uitgebreidere uitleg bij de vierde regel. Tannine versterkt in combinatie met veel eiwit en zout een metaalachtige of bittere smaak. Een rijpe, zachte rode wijn of een wijn met enige restzoetheid werkt dan beter."}
+      ]
+    },
+    "translations": { "en": {
+      "sourceRev": 1, "slug": "wine-with-cheese-five-rules-of-thumb", "translator": "demo translation, awaiting editorial review",
+      "title": "Wine with cheese: five rules of thumb",
+      "dek": "With a few simple principles you can find a good wine for almost any cheese, and discover that red is not always the best choice.",
+      "meta": "Five practical rules of thumb for pairing wine and cheese, from intensity to regional matches.",
+      "body": [
+        {"t":"p","x":"Cheese and wine are a classic pair, but not every combination works. These five rules of thumb will help you on your way."},
+        {"t":"list","items":["Match the intensity: a mild cheese calls for a light wine, a strong cheese for a wine with more body.","Acidity cuts through fat: a fresh white wine is often a better partner for creamy cheeses than a heavy red.","Sweet with salty: blue cheese and a sweet wine are a tried-and-tested combination.","Be careful with tannin: firm tannins often clash with washed-rind cheeses.","Choose from the same region: what grows together often goes together."]}
+      ]
+    } }
+  },
+  {
+    "id": "douro-schalie", "category": "travel", "date": "2026-12-12", "author": "Redactie (demo)", "minutes": 3, "hue": 18,
+    "nl": {
+      "rev": 1, "slug": "douro-schalie-terrassen-en-oude-wijngaarden",
+      "title": "Douro: schalie, terrassen en oude wijngaarden",
+      "dek": "Een reis door een van de meest spectaculaire wijnlandschappen van Europa, waar port en droge wijnen elkaar ontmoeten.",
+      "meta": "Reportage over de Douro: terrasbouw, oude gemengde wijngaarden en de opkomst van droge wijnen.",
+      "body": [
+        {"t":"p","x":"De Douro is een wijnstreek die u zich letterlijk moet verdienen: de wijngaarden hangen aan steile hellingen van schalie, en de rivier slingert er tientallen meters onder."},
+        {"t":"p","x":"Oude wijngaarden zijn vaak gemengd aangeplant, met tientallen druivenrassen door elkaar. Daaruit komt niet alleen port, maar steeds vaker ook droge wijn met veel karakter."},
+        {"t":"p","x":"In een volgend nummer volgt de volledige reportage. Deze Nederlandse introductie is bewust niet vertaald om te laten zien hoe het systeem met een ontbrekende vertaling omgaat."}
+      ]
+    },
+    "translations": {}
+  }
+]

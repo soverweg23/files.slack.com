@@ -1,0 +1,21 @@
+[
+ {"nl":"proefnotitie","en":"tasting note","note":"Altijd ‘tasting note’, niet ‘test note’."},
+ {"nl":"Geproefd & Beoordeeld","en":"Tasted & Rated","note":"Rubrieknaam."},
+ {"nl":"Achtergrond & Interviews","en":"Features & Interviews","note":"Rubrieknaam."},
+ {"nl":"Eten & Drinken","en":"Food & Wine","note":"Rubrieknaam."},
+ {"nl":"Reportages & Reizen","en":"Reports & Travel","note":"Rubrieknaam."},
+ {"nl":"Wijnkennis","en":"Wine Knowledge","note":"Rubrieknaam."},
+ {"nl":"afdronk","en":"finish","note":"Niet ‘aftertaste’ tenzij het specifiek om nasmaak gaat."},
+ {"nl":"zuren / zuurgraad","en":"acidity","note":"‘Fris’ = fresh; ‘strak’ = taut."},
+ {"nl":"houtrijping / op eik","en":"oak ageing / aged in oak","note":""},
+ {"nl":"herkomstbenaming","en":"appellation","note":"AOC, DOCa, DOC enz. blijven ongewijzigd."},
+ {"nl":"jaargang","en":"vintage","note":"Jaartallen nooit wijzigen."},
+ {"nl":"prijscategorie","en":"price band","note":"Cijfers en euro-bedragen ongewijzigd."},
+ {"nl":"druif / druivenras","en":"grape / grape variety","note":"Druivennamen in kleine letters, zoals Perswijn."},
+ {"nl":"mousserende wijn","en":"sparkling wine","note":""},
+ {"nl":"restzoet","en":"off-dry / residual sugar","note":"Afhankelijk van context."},
+ {"nl":"abonnement / proefnummer","en":"subscription / single issue","note":"Prijzen en voorwaarden nooit wijzigen."},
+ {"nl":"koopgids","en":"buyer’s guide","note":"Bijv. ‘koopgids 101 beste wijnen’."},
+ {"nl":"Overpeinzingen","en":"Overpeinzingen (column)","note":"Kolomtitel van Ronald de Groot: Nederlandse titel behouden, bij eerste vermelding ‘(Reflections)’."},
+ {"nl":"PERSWIJN, Wijngids, Wijnconcours","en":"unchanged","note":"Merk- en productnamen blijven Nederlands."}
+]

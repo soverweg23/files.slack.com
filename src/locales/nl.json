@@ -1,0 +1,128 @@
+{
+  "meta": {
+    "siteName": "Perswijn",
+    "title": "Perswijn - Hét wijnmagazine voor liefhebbers en professionals",
+    "description": "Onafhankelijk wijnmagazine uit Nederland: ruim 34.000 proefnotities, acht edities per jaar, reportages en proeverijen voor liefhebbers en professionals."
+  },
+  "a11y": { "skip": "Naar de inhoud", "menu": "Menu", "closeMenu": "Menu sluiten", "mainNav": "Hoofdmenu", "langNav": "Taalkeuze", "breadcrumb": "Kruimelpad", "footerNav": "Informatie" },
+  "demo": {
+    "banner": "Conceptdemo van een meertalige Perswijn-website. Dit is niet de live website; knoppen met het label ‘demo’ zijn niet gekoppeld.",
+    "badge": "demo",
+    "dialogTitle": "Demofunctie",
+    "dialogBody": "‘{feature}’ is in dit concept alleen een demonstratie. In de echte website wordt dit gekoppeld aan het bestaande systeem van perswijn.nl (accounts, abonnementen, betalingen). Er is nu niets verstuurd of opgeslagen.",
+    "close": "Sluiten",
+    "contentNote": "Demo-inhoud: dit is een voorbeeldtekst voor het concept en geen gepubliceerd Perswijn-artikel.",
+    "imageNote": "Beeldplaceholder (demo). Echte fotografie volgt uit het Perswijn-archief."
+  },
+  "nav": { "articles": "Artikelen", "tasting": "Proefnotities", "subscriptions": "Abonnementen", "agenda": "Agenda", "translations": "Vertaalbeheer" },
+  "btn": { "login": "Inloggen", "sendWine": "Wijn insturen", "readArticle": "Lees artikel", "readOnLive": "Lees op perswijn.nl", "allArticles": "Alle artikelen", "allNotes": "Alle proefnotities", "back": "Terug naar overzicht", "subscribe": "Abonneren", "newsletter": "Inschrijven", "viewNote": "Bekijk proefnotitie", "viewSubs": "Bekijk abonnementen", "all": "Alles" },
+  "cat": {
+    "background": "Achtergrond & Interviews", "columns": "Columns", "food": "Eten & Drinken", "news": "Nieuws", "tasted": "Geproefd & Beoordeeld", "travel": "Reportages & Reizen", "knowledge": "Wijnkennis"
+  },
+  "lang": { "label": "Taal", "switchTo": "Wissel naar {language}", "currentPage": "Deze pagina in {language}" },
+  "status": {
+    "published": "Beschikbaar", "outdated": "Vertaling verouderd", "missing": "Vertaling ontbreekt", "draft": "Concept", "source": "Bron", "planned": "Gepland", "notActive": "Niet geactiveerd",
+    "chipNlOnly": "Alleen in het Nederlands", "chipDemo": "Demo", "chipLive": "Origineel op perswijn.nl"
+  },
+  "notice": {
+    "missingTitle": "Dit artikel is nog niet beschikbaar in deze taal",
+    "missingBody": "Er is nog geen redactioneel goedgekeurde vertaling. Wij tonen geen automatische of onvolledige vertaling. Hieronder staat alleen de oorspronkelijke Nederlandse inleiding.",
+    "missingLink": "Lees het volledige artikel in het Nederlands",
+    "outdatedTitle": "Let op: deze vertaling is mogelijk verouderd",
+    "outdatedBody": "Het Nederlandse origineel is na de vertaling aangepast (bronversie {source}, vertaald vanaf versie {translated}). Het Nederlands is leidend.",
+    "outdatedLink": "Bekijk de actuele Nederlandse versie",
+    "originalLang": "Oorspronkelijke tekst (Nederlands)"
+  },
+  "home": {
+    "kicker": "Onafhankelijk wijnmagazine",
+    "title": "Hét wijnmagazine voor liefhebbers en professionals",
+    "lead": "Ruim 34.000 proefnotities, acht edities per jaar, reportages en proeverijen. Nu ook bij te lezen in het Engels.",
+    "stat1n": "bijna 40", "stat1": "jaar het meest invloedrijke Nederlandstalige wijnmagazine",
+    "stat2n": "8", "stat2": "edities per jaar",
+    "stat3n": "500+", "stat3": "wijnen geproefd en beoordeeld per editie",
+    "latest": "Laatste artikelen",
+    "tastedTitle": "Geproefd & Beoordeeld",
+    "tastedLead": "Uitgelichte proefnotities uit de demo.",
+    "fromLive": "Recent op perswijn.nl",
+    "fromLiveNote": "Koppen en korte inleidingen van de live website, ter referentie. Deze artikelen zijn nog niet vertaald.",
+    "agendaTitle": "Agenda",
+    "agendaNote": "Evenementen zoals vermeld op perswijn.nl; Engelse omschrijvingen zijn voorstellen voor redactionele controle.",
+    "ctaTitle": "Word abonnee",
+    "ctaBody": "Voor elke editie proeven en beoordelen we meer dan 500 wijnen. Lees alles in print en digitaal.",
+    "pill": "Meertalig concept"
+  },
+  "articles": {
+    "title": "Artikelen",
+    "lead": "Achtergronden, interviews, columns en reportages van de redactie.",
+    "filter": "Filter op rubriek",
+    "demoHeading": "Volledig voorbeeldartikelen (NL + EN)",
+    "liveHeading": "Koppen van perswijn.nl (referentie)",
+    "byline": "Door",
+    "minutes": "min. leestijd",
+    "published": "Gepubliceerd",
+    "updated": "Bijgewerkt",
+    "related": "Meer lezen",
+    "share": "Taalversies van dit artikel",
+    "readingNoResults": "Geen artikelen in deze rubriek."
+  },
+  "tasting": {
+    "title": "Proefnotities",
+    "lead": "Onafhankelijk geproefd en beoordeeld. De wijnen hieronder zijn fictieve demo-wijnen.",
+    "demoWine": "Demo-wijn, geen echte beoordeling",
+    "filter": "Filter op kleur",
+    "red": "Rood", "white": "Wit", "sparkling": "Mousserend", "fortified": "Versterkt", "rosé": "Rosé",
+    "score": "Score", "scoreOf": "van 100", "vintage": "Jaargang", "grape": "Druif", "appellation": "Herkomst", "producer": "Producent", "price": "Prijs", "priceBand": "Prijscategorie", "drinkWindow": "Drinkvenster", "pairing": "Bij het eten", "tastingNote": "Proefnotitie", "colour": "Kleur", "facts": "Wijngegevens",
+    "scoreHint": "Scoreschaal en prijscategorieën zijn in dit concept voorbeelden. De echte schaal komt uit het bestaande systeem.",
+    "noResults": "Geen wijnen met dit filter.",
+    "more": "Meer proefnotities"
+  },
+  "subs": {
+    "title": "Abonnementen",
+    "lead": "Kies het abonnement dat bij u past. Alle prijzen zijn overgenomen van perswijn.nl.",
+    "priceNote": "Prijzen en voorwaarden zoals getoond op perswijn.nl op 24 december 2026. Controleer ze vóór livegang opnieuw; ze zijn niet aangepast.",
+    "demoNote": "Bestellen is in dit concept niet gekoppeld (demo). Afrekenen blijft in het bestaande systeem van perswijn.nl.",
+    "mostChosen": "Meest gekozen", "popular": "Populair",
+    "benefitsTitle": "Wat u krijgt"
+  },
+  "translations": {
+    "title": "Vertaalbeheer",
+    "lead": "Demo van het redactionele overzicht: per artikel en wijn de status van elke taal. Statussen worden automatisch afgeleid uit de bronversie.",
+    "table": "Vertaalstatus per item",
+    "item": "Item", "type": "Type", "sourceRev": "Bronversie",
+    "typeArticle": "Artikel", "typeWine": "Proefnotitie",
+    "glossaryTitle": "Terminologielijst NL → EN",
+    "glossaryLead": "Vaste vertalingen voor consistent Brits Engels. Uitgebreide lijst: docs/TERMINOLOGIE.md.",
+    "dutch": "Nederlands", "english": "Engels", "note": "Opmerking",
+    "langConfigTitle": "Taalregister",
+    "langConfigBody": "Frans en Duits zijn in de architectuur voorbereid, maar niet geactiveerd. Ze verschijnen niet in de taalkeuze.",
+    "hreflangTitle": "hreflang-voorbeeld voor deze pagina's",
+    "legendTitle": "Statussen",
+    "legend": {
+      "published": "Vertaling is actueel en goedgekeurd.",
+      "outdated": "Origineel is na de vertaling gewijzigd; toont waarschuwing en blijft beschikbaar.",
+      "missing": "Geen vertaling; de pagina toont een duidelijke melding en geen verzonnen tekst.",
+      "planned": "Taal is voorbereid maar niet actief."
+    }
+  },
+  "form": {
+    "newsletterTitle": "Schrijf u in voor onze nieuwsbrief",
+    "newsletterLead": "Ontvang uitnodigingen voor wijnproeverijen, wijntips, het laatste wijnnieuws en onze flesaanvraag.",
+    "email": "E-mailadres", "type": "Type nieuwsbrief", "consumer": "Wijnliefhebber-nieuwsbrief", "business": "Zakelijke nieuwsbrief",
+    "company": "Bedrijf", "privacy": "We zullen uw gegevens met respect behandelen. Bezoek onze website voor meer informatie over onze privacypraktijken.",
+    "errEmailRequired": "Vul uw e-mailadres in.", "errEmailInvalid": "Vul een geldig e-mailadres in, bijvoorbeeld naam@voorbeeld.nl.", "errCompany": "Vul uw bedrijf in voor de zakelijke nieuwsbrief.",
+    "okDemo": "Bedankt! (Demo: er is niets verstuurd of opgeslagen.)"
+  },
+  "footer": {
+    "about": "Perswijn is het leidende platform voor zowel wijnliefhebbers als wijnprofessionals met een eigen magazine, wijnconcoursen, website, social media, proeverijen en seminars.",
+    "info": "Informatie", "terms": "Algemene voorwaarden", "privacyPolicy": "Privacy policy", "disclaimer": "Disclaimer", "contact": "Contact",
+    "copyright": "Copyright Perswijn. Alle rechten voorbehouden.",
+    "liveNote": "Juridische pagina’s verwijzen naar de live website."
+  },
+  "seo": {
+    "articlesTitle": "Artikelen - Perswijn", "articlesDesc": "Achtergronden, interviews, columns en reportages over wijn van de Perswijn-redactie.",
+    "tastingTitle": "Proefnotities - Perswijn", "tastingDesc": "Onafhankelijk geproefde en beoordeelde wijnen (demo-inhoud).",
+    "subsTitle": "Abonnementen - Perswijn", "subsDesc": "Abonneer op het wijnmagazine Perswijn: jaarabonnement, proefabonnement, proefnummer, cadeau of digital only.",
+    "translationsTitle": "Vertaalbeheer (demo) - Perswijn", "translationsDesc": "Demo van het redactionele vertaaloverzicht."
+  },
+  "js": { "demoNeeded": "Demofunctie" }
+}
