@@ -2,12 +2,28 @@
   "env": {
     "CLAUDE_MEM_TELEMETRY": "0",
     "CLAUDE_MEM_AUTO_UPDATE": "false",
-    "CAVEMAN_DEFAULT_MODE": "lite"
+    "CAVEMAN_DEFAULT_MODE": "lite",
+    "ECC_HOOK_PROFILE": "minimal"
   },
   "enabledMcpjsonServers": [
     "task-master-ai",
-    "context7"
+    "context7",
+    "codegraph"
   ],
+  "hooks": {
+    "SessionStart": [
+      {
+        "matcher": "startup|resume",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/gstack-browser.sh",
+            "timeout": 120
+          }
+        ]
+      }
+    ]
+  },
   "enabledPlugins": {
     "ponytail@ponytail": true,
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
@@ -41,7 +57,14 @@
     "business-growth-skills@claude-code-skills": true,
     "finance-skills@claude-code-skills": true,
     "business-operations-skills@claude-code-skills": true,
-    "commercial-skills@claude-code-skills": true
+    "commercial-skills@claude-code-skills": true,
+    "ecc@ecc": true,
+    "repomix-mcp@repomix": true,
+    "repomix-commands@repomix": true,
+    "repomix-explorer@repomix": true,
+    "planning-with-files@planning-with-files": true,
+    "firecrawl@firecrawl": true,
+    "claude-hud@claude-hud": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -173,20 +196,36 @@
           "skills"
         ]
       }
-    }
-  },
-  "hooks": {
-    "SessionStart": [
-      {
-        "matcher": "startup|resume",
-        "hooks": [
-          {
-            "type": "command",
-            "command": "\"$CLAUDE_PROJECT_DIR\"/.claude/hooks/gstack-browser.sh",
-            "timeout": 120
-          }
-        ]
+    },
+    "ecc": {
+      "source": {
+        "source": "github",
+        "repo": "affaan-m/ECC"
       }
-    ]
+    },
+    "repomix": {
+      "source": {
+        "source": "github",
+        "repo": "yamadashy/repomix"
+      }
+    },
+    "planning-with-files": {
+      "source": {
+        "source": "github",
+        "repo": "OthmanAdi/planning-with-files"
+      }
+    },
+    "firecrawl": {
+      "source": {
+        "source": "github",
+        "repo": "firecrawl/firecrawl-claude-plugin"
+      }
+    },
+    "claude-hud": {
+      "source": {
+        "source": "github",
+        "repo": "jarrodwatts/claude-hud"
+      }
+    }
   }
 }
