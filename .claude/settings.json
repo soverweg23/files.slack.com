@@ -1,8 +1,13 @@
 {
   "env": {
     "CLAUDE_MEM_TELEMETRY": "0",
-    "CLAUDE_MEM_AUTO_UPDATE": "false"
+    "CLAUDE_MEM_AUTO_UPDATE": "false",
+    "CAVEMAN_DEFAULT_MODE": "lite"
   },
+  "enabledMcpjsonServers": [
+    "task-master-ai",
+    "context7"
+  ],
   "enabledPlugins": {
     "ponytail@ponytail": true,
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
@@ -21,7 +26,22 @@
     "document-skills@anthropic-agent-skills": true,
     "example-skills@anthropic-agent-skills": true,
     "andrej-karpathy-skills@karpathy-skills": true,
-    "mattpocock-skills@mattpocock": true
+    "mattpocock-skills@mattpocock": true,
+    "codex@openai-codex": true,
+    "hyperframes@hyperframes": true,
+    "caveman@caveman": true,
+    "financial-analysis@claude-for-financial-services": true,
+    "equity-research@claude-for-financial-services": true,
+    "private-equity@claude-for-financial-services": true,
+    "commercial-legal@claude-for-legal": true,
+    "privacy-legal@claude-for-legal": true,
+    "employment-legal@claude-for-legal": true,
+    "corporate-legal@claude-for-legal": true,
+    "c-level-skills@claude-code-skills": true,
+    "business-growth-skills@claude-code-skills": true,
+    "finance-skills@claude-code-skills": true,
+    "business-operations-skills@claude-code-skills": true,
+    "commercial-skills@claude-code-skills": true
   },
   "extraKnownMarketplaces": {
     "ponytail": {
@@ -113,10 +133,46 @@
         "source": "github",
         "repo": "mattpocock/skills"
       }
+    },
+    "openai-codex": {
+      "source": {
+        "source": "github",
+        "repo": "openai/codex-plugin-cc"
+      }
+    },
+    "claude-for-financial-services": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/financial-services"
+      }
+    },
+    "claude-for-legal": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/claude-for-legal"
+      }
+    },
+    "claude-code-skills": {
+      "source": {
+        "source": "github",
+        "repo": "alirezarezvani/claude-skills"
+      }
+    },
+    "caveman": {
+      "source": {
+        "source": "github",
+        "repo": "JuliusBrussee/caveman"
+      }
+    },
+    "hyperframes": {
+      "source": {
+        "source": "github",
+        "repo": "heygen-com/hyperframes",
+        "sparsePaths": [
+          ".claude-plugin",
+          "skills"
+        ]
+      }
     }
-  },
-  "enabledMcpjsonServers": [
-    "task-master-ai",
-    "context7"
-  ]
+  }
 }
