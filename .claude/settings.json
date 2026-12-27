@@ -1,10 +1,122 @@
 {
-  "extraKnownMarketplaces": {
-    "ponytail": {
-      "source": { "source": "github", "repo": "DietrichGebert/ponytail" }
-    }
+  "env": {
+    "CLAUDE_MEM_TELEMETRY": "0",
+    "CLAUDE_MEM_AUTO_UPDATE": "false"
   },
   "enabledPlugins": {
-    "ponytail@ponytail": true
-  }
+    "ponytail@ponytail": true,
+    "ui-ux-pro-max@ui-ux-pro-max-skill": true,
+    "claude-mem@thedotmack": true,
+    "marketing-skills@marketingskills": true,
+    "context7@context7-marketplace": true,
+    "developer-essentials@claude-code-workflows": true,
+    "comprehensive-review@claude-code-workflows": true,
+    "business-analytics@claude-code-workflows": true,
+    "claude-seo@agricidaniel-claude-seo": true,
+    "taskmaster@taskmaster": true,
+    "impeccable@impeccable": true,
+    "taste-skill@taste-skill": true,
+    "gstack@gstack": true,
+    "graphify@graphify": true,
+    "document-skills@anthropic-agent-skills": true,
+    "example-skills@anthropic-agent-skills": true,
+    "andrej-karpathy-skills@karpathy-skills": true,
+    "mattpocock-skills@mattpocock": true
+  },
+  "extraKnownMarketplaces": {
+    "ponytail": {
+      "source": {
+        "source": "github",
+        "repo": "DietrichGebert/ponytail"
+      }
+    },
+    "ui-ux-pro-max-skill": {
+      "source": {
+        "source": "github",
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill"
+      }
+    },
+    "thedotmack": {
+      "source": {
+        "source": "github",
+        "repo": "thedotmack/claude-mem"
+      }
+    },
+    "marketingskills": {
+      "source": {
+        "source": "github",
+        "repo": "coreyhaines31/marketingskills"
+      }
+    },
+    "context7-marketplace": {
+      "source": {
+        "source": "github",
+        "repo": "upstash/context7"
+      }
+    },
+    "claude-code-workflows": {
+      "source": {
+        "source": "github",
+        "repo": "wshobson/agents"
+      }
+    },
+    "agricidaniel-claude-seo": {
+      "source": {
+        "source": "github",
+        "repo": "AgriciDaniel/claude-seo"
+      }
+    },
+    "taskmaster": {
+      "source": {
+        "source": "github",
+        "repo": "eyaltoledano/claude-task-master"
+      }
+    },
+    "impeccable": {
+      "source": {
+        "source": "github",
+        "repo": "pbakaus/impeccable"
+      }
+    },
+    "taste-skill": {
+      "source": {
+        "source": "github",
+        "repo": "Leonxlnx/taste-skill"
+      }
+    },
+    "gstack": {
+      "source": {
+        "source": "github",
+        "repo": "garrytan/gstack"
+      }
+    },
+    "graphify": {
+      "source": {
+        "source": "github",
+        "repo": "Graphify-Labs/graphify"
+      }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
+      }
+    },
+    "karpathy-skills": {
+      "source": {
+        "source": "github",
+        "repo": "multica-ai/andrej-karpathy-skills"
+      }
+    },
+    "mattpocock": {
+      "source": {
+        "source": "github",
+        "repo": "mattpocock/skills"
+      }
+    }
+  },
+  "enabledMcpjsonServers": [
+    "task-master-ai",
+    "context7"
+  ]
 }
